@@ -22,4 +22,4 @@ To run the tests, run:
 go test ./...
 ```
 
-This project requires **Go 1.27.3 or later**.
+This project implements a subset of the protocol described in [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035). It requires **Go 1.27.3 or later**.
